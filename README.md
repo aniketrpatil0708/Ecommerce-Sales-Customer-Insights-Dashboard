@@ -57,23 +57,23 @@ The dataset contains order-level information including:
 
 ## 🔍 Key Insights
 
-📊 Key Insights
-Total Sales: 2.30M generated across all orders.
-Total Profit: 286.40K, resulting in an overall Profit Margin of 12.47%.
-Total Quantity Sold: Approximately 38K units.
-Average Discount: 0.16 (16%) across all transactions.
-Technology was the top-performing category with roughly 0.85M in sales, followed by Furniture (~0.75M) and Office Supplies (~0.70M).
-Copiers generated the highest profit among sub-categories at approximately 55K, outperforming Phones and Accessories.
-Standard Class shipping contributed the highest profit, at approximately 170K, far exceeding other shipping modes.
-West Region led regional sales with approximately 725.46K (31.58%) of total sales.
-Regional sales distribution:
-West: 725.46K (31.58%)
-East: 678.78K (29.55%)
-Central: 501.24K (21.82%)
-South: 391.72K (17.05%)
-California was the highest-selling state with approximately 0.45M in sales, followed by New York (~0.33M) and Texas (~0.18M).
-The Consumer segment accounted for the largest share of sales at approximately 1.16M (50.56%).
-Corporate customers contributed approximately 0.71M (30.74%), while Home Office customers generated around 0.43M (18.70%).
+- 📊 Key Insights
+- Total Sales: 2.30M generated across all orders.
+- Total Profit: 286.40K, resulting in an overall Profit Margin of 12.47%.
+- Total Quantity Sold: Approximately 38K units.
+- Average Discount: 0.16 (16%) across all transactions.
+- Technology was the top-performing category with roughly 0.85M in sales, followed by Furniture (~0.75M) and Office Supplies (~0.70M).
+- Copiers generated the highest profit among sub-categories at approximately 55K, outperforming Phones and Accessories.
+- Standard Class shipping contributed the highest profit, at approximately 170K, far exceeding other shipping modes.
+- West Region led regional sales with approximately 725.46K (31.58%) of total sales.
+- Regional sales distribution:
+- West: 725.46K (31.58%)
+- East: 678.78K (29.55%)
+- Central: 501.24K (21.82%)
+- South: 391.72K (17.05%)
+- California was the highest-selling state with approximately 0.45M in sales, followed by New York (~0.33M) and Texas (~0.18M).
+- The Consumer segment accounted for the largest share of sales at approximately 1.16M (50.56%).
+- Corporate customers contributed approximately 0.71M (30.74%), while Home Office customers generated around 0.43M (18.70%).
 
 ## 📷 Dashboard Preview
 
