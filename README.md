@@ -67,10 +67,10 @@ The dataset contains order-level information including:
 - Standard Class shipping contributed the highest profit, at approximately 170K, far exceeding other shipping modes.
 - West Region led regional sales with approximately 725.46K (31.58%) of total sales.
 - Regional sales distribution:
-- West: 725.46K (31.58%)
-- East: 678.78K (29.55%)
-- Central: 501.24K (21.82%)
-- South: 391.72K (17.05%)
+ West: 725.46K (31.58%)
+ East: 678.78K (29.55%)
+ Central: 501.24K (21.82%)
+ South: 391.72K (17.05%)
 - California was the highest-selling state with approximately 0.45M in sales, followed by New York (~0.33M) and Texas (~0.18M).
 - The Consumer segment accounted for the largest share of sales at approximately 1.16M (50.56%).
 - Corporate customers contributed approximately 0.71M (30.74%), while Home Office customers generated around 0.43M (18.70%).
